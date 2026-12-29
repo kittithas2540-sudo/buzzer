@@ -1,5 +1,5 @@
 export const firebaseConfig = {
-  apiKey: 'AIzaSyCa9ZgPVb7YWx-9RYINExEE45wFmGgWNTY',
+  apiKey: "AIzaSyCa9ZgPVb7YWx-9RYINExEE45wFmGgWNIY",
   authDomain: 'buzzer-d75da.firebaseapp.com',
   databaseURL: 'https://buzzer-d75da-default-rtdb.asia-southeast1.firebasedatabase.app',
   projectId: 'buzzer-d75da',
